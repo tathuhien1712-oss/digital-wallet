@@ -1,0 +1,35 @@
+{
+  "project": "digital-wallet",
+  "brd": "WALLET-TRF-BANK-BRD-001",
+  "version": "1.0",
+  "generated": "2026-04-19",
+  "style": "Swiss Minimalism + Professional Banking",
+  "stack": "html-alpine",
+  "colors": {
+    "primary":     "#1E3A5F",
+    "secondary":   "#2563EB",
+    "accent":      "#16A34A",
+    "background":  "#F8FAFC",
+    "foreground":  "#0F172A",
+    "muted":       "#64748B",
+    "border":      "#E2E8F0",
+    "destructive": "#DC2626",
+    "card":        "#FFFFFF"
+  },
+  "fonts": {
+    "heading": "IBM Plex Sans",
+    "body":    "IBM Plex Sans",
+    "mono":    "IBM Plex Mono"
+  },
+  "radius": "12px",
+  "shadows": {
+    "card": "0 1px 3px 0 rgba(0,0,0,0.07), 0 1px 2px -1px rgba(0,0,0,0.05)",
+    "lg":   "0 4px 6px -1px rgba(0,0,0,0.08), 0 2px 4px -2px rgba(0,0,0,0.05)"
+  },
+  "design_rationale": {
+    "style": "Swiss Modernism 2.0 — grid-based, high contrast, single accent",
+    "color_psychology": "Navy (#1E3A5F) builds institutional trust; blue (#2563EB) signals action; green (#16A34A) confirms success",
+    "typography": "IBM Plex Sans — purpose-built for financial/banking applications; humanist but rational",
+    "avoid": ["playful elements", "unclear fees", "AI purple/pink gradients", "emoji icons"]
+  }
+}
